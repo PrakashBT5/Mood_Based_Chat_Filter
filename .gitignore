@@ -1,0 +1,25 @@
+# ----------------------------------------------------------------------
+# Python Specific Files
+# ----------------------------------------------------------------------
+
+# Compiled source files (byte code)
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment folder (Venv)
+# This is crucial as virtual environments are local to your machine.
+VCenv/
+
+# Ignore automatically generated test files
+.coverage
+.tox
+
+
+# VS Code directory (stores workspace settings)
+.vscode/
+
+
+# Windows files
+Thumbs.db
